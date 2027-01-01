@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: |cff65d9ffShed|r
+## Notes: Select and abandon quests by filter or by hand.
+## Category: Questing
+## IconTexture: Interface\AddOns\Shed\ShedMinimap
+## Version: 0.1.0
+## SavedVariablesPerCharacter: ShedDB
+
+Core.lua
+QuestLog.lua
+Selection.lua
+Batch.lua
+UI.lua
