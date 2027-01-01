@@ -24,6 +24,7 @@ return function(Shed)
     end
     function methods:IsShown() return self.shown end
     function methods.CreateFontString(_) return object() end
+    function methods.CreateTexture(_) return object() end
     function CreateFrame(_, name)
         local frame = object(name)
         frame.TitleText = object()
