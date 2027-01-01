@@ -3,7 +3,9 @@
 ## Notes: Select and abandon quests by filter or by hand.
 ## Category: Questing
 ## IconTexture: Interface\AddOns\Shed\ShedMinimap
+# x-release-please-start-version
 ## Version: 0.1.0
+# x-release-please-end
 ## SavedVariablesPerCharacter: ShedDB
 
 Core.lua

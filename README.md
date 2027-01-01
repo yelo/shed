@@ -53,3 +53,9 @@ luacheck Shed tests
 ## License
 
 Shed is distributed under the MIT License. See [LICENSE](LICENSE).
+
+## Releases
+
+Shed uses Release Please to prepare version bumps and GitHub releases from
+Conventional Commits. See [docs/releasing.md](docs/releasing.md) for the
+release workflow and repository settings.
