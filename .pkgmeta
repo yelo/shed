@@ -1,0 +1,17 @@
+package-as: Shed
+move-folders:
+  Shed/Shed: Shed
+ignore:
+  - .github
+  - .luacheckrc
+  - .release-please-manifest.json
+  - AGENTS.md
+  - CHANGELOG.md
+  - CURSEFORGE.md
+  - LICENSE
+  - README.md
+  - artwork
+  - docs
+  - release-please-config.json
+  - tests
+  - version.txt
