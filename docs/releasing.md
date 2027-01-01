@@ -5,9 +5,10 @@ prepare a release pull request from Conventional Commits merged into `main`.
 
 ## Release flow
 
-1. Use Conventional Commit subjects when merging changes: `feat:` requests a
-   feature release, `fix:` requests a patch release, and `!` marks a breaking
-   change. Documentation-only and chore commits do not request a release.
+1. Squash-merge change pull requests with a Conventional Commit title:
+   `feat:` requests a feature release, `fix:` requests a patch release, and
+   `!` marks a breaking change. This keeps one changelog entry per pull
+   request. Documentation-only and chore commits do not request a release.
 2. The `release-please` workflow opens or updates a release pull request with
    the generated `CHANGELOG.md` and version updates.
 3. Review and merge the release pull request. Release Please then creates the
